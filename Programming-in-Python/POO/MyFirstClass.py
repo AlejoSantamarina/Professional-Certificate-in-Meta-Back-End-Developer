@@ -1,6 +1,8 @@
 class MyFirstClass:
-    print("Quien escribio esto?")
     index = "Autor-libro"
+
+    def __init__(self):
+        print("Quien escribio esto?")
     def hand_list(self, philosopher, book):
         print(MyFirstClass.index)
         print(philosopher + " wrote the book: " + book)
